@@ -65,6 +65,9 @@ s.close()
 
 
 <img width="448" height="405" alt="image" src="https://github.com/user-attachments/assets/77240a5c-7ca1-408d-8ef0-8cc36622dfac" />
+
+
+
 ## client:
 
 
