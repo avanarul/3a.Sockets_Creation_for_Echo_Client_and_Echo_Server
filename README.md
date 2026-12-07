@@ -62,16 +62,10 @@ s.close()
 ~~~
 ## OUPUT
 ## server: 
-
-
-<img width="448" height="405" alt="image" src="https://github.com/user-attachments/assets/77240a5c-7ca1-408d-8ef0-8cc36622dfac" />
-
-
-
 ## client:
 
+<img width="1175" height="460" alt="Screenshot 2026-12-07 083954" src="https://github.com/user-attachments/assets/71c24830-9881-48a8-bf58-92203347e6a5" />
 
-<img width="512" height="430" alt="image" src="https://github.com/user-attachments/assets/f042f70a-c0d0-4bda-94af-48f87e580a1b" />
 
 ## RESULT
 Thus, the python program for creating Echo Client and Echo Server using TCP Sockets Links 
